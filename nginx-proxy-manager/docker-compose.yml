@@ -8,8 +8,8 @@ services:
       - "443:443"    # HTTPS
       - "81:81"      # Admin UI
     volumes:
-      - /mnt/storage/npm/data:/data
-      - /mnt/storage/npm/letsencrypt:/etc/letsencrypt
+      - /mnt/ssd/nginx/data:/data
+      - /mnt/ssd/nginx/letsencrypt:/etc/letsencrypt
     networks:
       - proxy
 
