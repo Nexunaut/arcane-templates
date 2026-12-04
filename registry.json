@@ -95,6 +95,16 @@
     "compose_url": "https://raw.githubusercontent.com/Nexunaut/arcane-templates/main/scrypted/docker-compose.yml",
     "env_url": "https://raw.githubusercontent.com/Nexunaut/arcane-templates/main/scrypted/.env.example",
     "tags": ["smart-home", "cameras"]
+  },
+  {
+    "id": "nginx-proxy-manager",
+    "name": "Nginx Proxy Manager",
+    "description": "Reverse proxies and Let's Encrypt SSL",
+    "version": "1.0.0",
+    "author": "Danny",
+    "compose_url": "https://raw.githubusercontent.com/Nexunaut/arcane-templates/main/nginx-proxy-manager/docker-compose.yml",
+    "env_url": "https://raw.githubusercontent.com/Nexunaut/arcane-templates/main/nginx-proxy-manager/.env.example",
+    "tags": ["proxy", "ssl"]
   }
   ]
 }
