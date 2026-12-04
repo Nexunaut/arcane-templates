@@ -4,8 +4,8 @@ services:
     container_name: nginx-proxy-manager
     restart: unless-stopped
     ports:
-      - "80:80"      # HTTP
-      - "443:443"    # HTTPS
+      - "8082:80"      # HTTP
+      - "4433:443"    # HTTPS
       - "81:81"      # Admin UI
     volumes:
       - /mnt/ssd/nginx/data:/data
